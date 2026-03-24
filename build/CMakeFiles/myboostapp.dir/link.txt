@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/myboostapp.dir/link.d CMakeFiles/myboostapp.dir/main.cpp.o -o myboostapp  -luring

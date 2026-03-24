@@ -1,0 +1,3 @@
+/home/zeina/boost-project/build/CMakeFiles/myboostapp.dir
+/home/zeina/boost-project/build/CMakeFiles/edit_cache.dir
+/home/zeina/boost-project/build/CMakeFiles/rebuild_cache.dir
